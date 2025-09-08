@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>LIST PAGE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto|Ubuntu+Condensed|Roboto+Slab" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" crossorigin="anonymous">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/nav.css">
+
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/list.css">
+    <link rel="stylesheet" href="styles/grid_12.css">
+    <link rel="stylesheet" href="styles/media-queries.css">
+</head>
+<body>
+    <div class="navigation-wrapper">
+        <div class="logo">
+            <img src="images/do.png" alt="Logo">
+        </div>
+
+        <div class="center-column">
+            <div class="banner-image"></div>
+
+            <!-- Navigation Links -->
+            <div class="links-wrapper">
+                <div class="nav-link"><a href="index.html">HOME</a></div>
+                <div class="nav-link"><a href="blog.html">BLOG</a></div>
+                
+                <div class="nav-link">
+                    <a href="agent.html">AGENT</a>
+                </div>
+                <div class="nav-link"><a href="login.html">LOGIN</a></div>
+                <div class="nav-link"><a href="contact.html">CONTACT</a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner -->
+    <div class="inside-banner">
+        <div class="container"> 
+            <div class="h2">
+            <h2>Buy, Sale & Rent</h2></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="properties-listing spacer">
+            <div class="row">
+                <!-- Sidebar: Search & Hot Properties -->
+                <div class="col-lg-3 col-sm-4">
+                    <!-- Search Form -->
+                    <div class="search-form">
+                        <div class="h2"><h4><i class="fas fa-search"></i> Search for</h4></div>
+                        <input type="text" class="form-control" placeholder="Search Properties">
+                        
+                        <div class="row">
+                            <div class="col-lg-5">
+                                <select class="form-control">
+                                    <option>Buy</option>
+                                    <option>Rent</option>
+                                    <option>Sale</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-7">
+                                <select class="form-control">
+                                    <option>Price</option>
+                                    <option>$150,000 - $200,000</option>
+                                    <option>$200,000 - $250,000</option>
+                                    <option>$250,000 - $300,000</option>
+                                    <option>$300,000 - above</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <select class="form-control">
+                                    <option>Property Type</option>
+                                    <option>Apartment</option>
+                                    <option>Building</option>
+                                    <option>Office Space</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">Find Now</button>
+                    </div>
+
+                    <!-- Hot Properties -->
+                    <div class="hot-properties">
+                        <div class="h2"><h4>Properties</h4></div>
+                        <div class="row">
+                            <div class="col-lg-4 col-sm-5">
+                                <img src="images/backgrounds/1.jpg" class="img-responsive img-circle" alt="properties">
+                            </div>
+                            <div class="col-lg-8 col-sm-7">
+                                <h5><a href="property-detail.php">Integer sed porta quam</a></h5>
+                                <p class="price">$300,000</p>
+                            </div>
+                        </div>
+                    
+                        <div class="row">
+                            <div class="col-lg-4 col-sm-5">
+                                <img src="images/backgrounds/2.jpg" class="img-responsive img-circle" alt="properties">
+                            </div>
+                            <div class="col-lg-8 col-sm-7">
+                                <h5><a href="property-detail.php">Integer sed porta quam</a></h5>
+                                <p class="price">$300,000</p>
+                            </div>
+                        </div>
+                    
+                        <div class="row">
+                            <div class="col-lg-4 col-sm-5">
+                                <img src="images/backgrounds/3.jpg" class="img-responsive img-circle" alt="properties">
+                            </div>
+                            <div class="col-lg-8 col-sm-7">
+                                <h5><a href="property-detail.php">Integer sed porta quam</a></h5>
+                                <p class="price">$300,000</p>
+                            </div>
+                        </div>
+                    
+                        <div class="row">
+                            <div class="col-lg-4 col-sm-5">
+                                <img src="images/backgrounds/4.jpg" class="img-responsive img-circle" alt="properties">
+                            </div>
+                            <div class="col-lg-8 col-sm-7">
+                                <h5><a href="property-detail.php">Integer sed porta quam</a></h5>
+                                <p class="price">$300,000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div> <!-- Close Sidebar Column -->
+
+                <!-- Main Content: Property Listings -->
+                <div class="col-lg-9 col-sm-8">
+                    <div class="sortby clearfix">
+                        <div class="pull-left result">Showing: 5 of 100 </div>
+                        <!-- <div class="pull-right">
+                            <select class="form-control">
+                                <option>Sort by</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                            </select>
+                        </div> -->
+                    </div>
+
+                    <div class="row">
+                        <!-- Properties Loop -->
+                        <div class="col-lg-4 col-sm-6">
+                            <div class="properties">
+                                <div class="image-holder">
+                                    <img src="images/backgrounds/1.jpg" class="img-responsive" alt="properties">
+                                    <div class="status sold">Sold</div>
+                                </div>
+                                <h4><a href="property-detail.php">Royal Inn</a></h4>
+                                <p class="price">Price: $234,000</p>
+                                <div class="listing-detail">
+                                    <span data-toggle="tooltip" title="Bed Room">5</span> 
+                                    <span data-toggle="tooltip" title="Living Room">2</span> 
+                                    <span data-toggle="tooltip" title="Parking">2</span> 
+                                    <span data-toggle="tooltip" title="Kitchen">1</span>
+                                </div>
+                                <a class="btn btn-primary" href="property-detail.php">View Details</a>
+                            </div>
+                        </div>
+                        <!-- Repeat similar block for other properties -->
+                        <div class="col-lg-4 col-sm-6">
+                            <div class="properties">
+                                <div class="image-holder">
+                                    <img src="images/backgrounds/2.jpg" class="img-responsive" alt="properties">
+                                    <div class="status sold">Sold</div>
+                                </div>
+                                <h4><a href="property-detail.php">Royal Inn</a></h4>
+                                <p class="price">Price: $34,900</p>
+                                <div class="listing-detail">
+                                    <span data-toggle="tooltip" title="Bed Room">5</span> 
+                                    <span data-toggle="tooltip" title="Living Room">2</span> 
+                                    <span data-toggle="tooltip" title="Parking">2</span> 
+                                    <span data-toggle="tooltip" title="Kitchen">1</span>
+                                </div>
+                                <a class="btn btn-primary" href="property-detail.php">View Details</a>
+                            </div>
+                        </div>
+
+
+                         <!-- properties -->
+      <div class="col-lg-4 col-sm-6">
+        <div class="properties">
+          <div class="image-holder"><img src="images/backgrounds/3.jpg" class="img-responsive" alt="properties">
+            <div class="status sold">RENT</div>
+          </div>
+          <h4><a href="property-detail.php">Royal Inn</a></h4>
+          <p class="price">Price: $45,900</p>
+          <div class="listing-detail"><span data-toggle="tooltip" data-placement="bottom" data-original-title="Bed Room">5</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Living Room">2</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Parking">2</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Kitchen">1</span> </div>
+          <a class="btn btn-primary" href="property-detail.php">View Details</a>
+        </div>
+        </div>
+
+        <div class="col-lg-4 col-sm-6">
+            <div class="properties">
+              <div class="image-holder"><img src="images/backgrounds/4.jpg" class="img-responsive" alt="properties">
+                <div class="status sold">Sold</div>
+              </div>
+              <h4><a href="property-detail.php">RENT</a></h4>
+              <p class="price">Price: $289,900</p>
+              <div class="listing-detail"><span data-toggle="tooltip" data-placement="bottom" data-original-title="Bed Room">5</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Living Room">2</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Parking">2</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Kitchen">1</span> </div>
+              <a class="btn btn-primary" href="property-detail.php">View Details</a>
+            </div>
+            </div>
+            <!-- properties -->
+      
+            <!-- properties -->
+            <div class="col-lg-4 col-sm-6">
+            <div class="properties">
+              <div class="image-holder"><img src="images/backgrounds/5.jpg" class="img-responsive" alt="properties">
+                <div class="status sold">Sold</div>
+              </div>
+              <h4><a href="property-detail.php">Royal Inn</a></h4>
+              <p class="price">Price: $234,900</p>
+              <div class="listing-detail"><span data-toggle="tooltip" data-placement="bottom" data-original-title="Bed Room">5</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Living Room">2</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Parking">2</span> <span data-toggle="tooltip" data-placement="bottom" data-original-title="Kitchen">1</span> </div>
+              <a class="btn btn-primary" href="property-detail.php">View Details</a>
+            </div>
+            </div>
+                         
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="center">
+                        <ul class="pagination">
+                            <li><a href="#">«</a></li>
+                            <li><a href="#">1</a></li>
+                            <li><a href="#">2</a></li>
+                            <li><a href="#">3</a></li>
+                            <li><a href="#">4</a></li>
+                            <li><a href="#">5</a></li>
+                            <li><a href="#">»</a></li>
+                        </ul>
+                    </div>
+                </div> <!-- Close Main Content Column -->
+            </div> <!-- Close Row -->
+        </div> <!-- Close Properties Listing -->
+    </div> <!-- Close Container -->
+    <section id="content">
+        <div class="container_12">
+          <div class="grid_8">
+            <h2 class="top-1 p3">Welcome message!</h2>
+            <p class="p2">Real Estate is one of free website templates created by TemplateMonster.com team. This website template is optimized for 1280X1024 screen resolution. It is also XHTML &amp; CSS valid.</p>
+            <p class="line-1">Download the basic package of this Real Estate Template (without PSD source) that is available for anyone without registration. If you need PSD source files, please go to the template download page at TemplateMonster to leave the e-mail address that you want the free template ZIP package to be delivered to.</p>
+            <h2 class="p4">Buyers. Sellers. Proprietors. Agents.</h2>
+            <div class="wrap block-1">
+              <div> <img src="images/backgrounds/1.jpg" alt="" class="img-border">
+                <h3>Selling</h3>
+                <p>Nam liber tempor cum soluta no eleifend option congue nihil imperdiet doming iquod mazim placerat.</p>
+                <a href="#" class="button">More</a>
+              </div>
+              <div> <img src="images/backgrounds/page1-img2.jpg" alt="" class="img-border">
+                <h3>Investing</h3>
+                <p>Nam liber tempor cum soluta no eleifend option congue nihil imperdiet doming iquod mazim placerat.</p>
+                <a href="#" class="button">More</a>
+              </div>
+              <div class="last"> <img src="images/backgrounds/page1-img3.jpg" alt="" class="img-border">
+                <h3>Renting</h3>
+                <p>Nam liber tempor cum soluta no eleifend option congue nihil imperdiet doming iquod mazim placerat.</p>
+                <a href="#" class="button">More</a>
+              </div>
+            </div>
+          </div>
+          <div class="grid_4">
+            <div class="left-1">
+              <h2 class="top-1 p3">Find your home</h2>
+              <form id="form-1" class="form-1 bot-1" action="#">
+                <div class="select-1">
+                  <label>Home type</label><br>
+                  <select class="form-select form-select-lg mb-3" aria-label=".form-select-lg example">
+                    <option selected>Select Home Type </option>
+                    <option value="1">Two Room</option>
+                    <option value="2">Three Room</option>
+                    <option value="3">Five Room</option>
+                  </select><br>
+  
+                </div>
+                <div>
+                  <label>Location</label>
+                  <input type="text" value="Address, City, Zip" onblur="if(this.value=='') this.value='Address, City, Zip'" onfocus="if(this.value =='Address, City, Zip' ) this.value=''">
+                </div>
+                
+                <button type="submit" class="button">Search</button>
+                <div class="clear"></div>
+              </form>
+            </div>
+          </div>
+          
+              <h2 class="p3">Find our office</h2>
+              <img src="images/backgrounds/page1-img4.png" alt="">
+              <div class="lists">
+                <ul class="list">
+                  <li><a href="#">Asia</a></li>
+                  <li><a href="#">Australia</a></li>
+                  <li><a href="#">Africa</a></li>
+                
+                  <li><a href="#">Europe</a></li>
+                  <li><a href="#">Latin America</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="clear"></div>
+        </div>
+      </section>
+  

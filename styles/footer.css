@@ -1,0 +1,97 @@
+.footer {
+background:url(../images/backgrounds/13.jpg) #222;
+padding: 100px;
+height: 200px;
+color: black;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.footer {
+    background-color: #11122b;
+    color:black;
+    font-family: "Ubuntu Condensed", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* flex-direction:row-reverse; */
+    height: 100px;
+    margin-top: -4px;
+}
+
+.footer > .logo-footer img {
+    width: 280px;
+    height: 100%;
+    /* filter: brightness(50%); */
+    opacity: 0.5;
+}
+.footer > .footer-phone-hours span {
+    margin-left: 5px;
+    margin-right: 10px;
+    font-size: 1em;
+    letter-spacing: 2px;
+    justify-content: center;
+}
+
+.footer > .footer-phone-hours > .hours {
+    font-size: 0.8em;
+    color: #cea135;
+    text-transform: uppercase;
+}
+
+
+
+.footer > .links-wrapper {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    width: 400px;
+}
+
+.footer > .social-media-icons-wrapper {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    width: 300px;
+    display: flex;
+    justify-content: right;
+}
+
+.footer > .social-media-icons-wrapper a {
+    font-size: 1.5em;
+    color: #cbcbcb;
+    transition: 0.5s;
+}
+
+.footer > .social-media-icons-wrapper a:hover {
+    color: #cea135;
+}
+
+.footer > .copyright-wrapper {
+    margin-bottom: 42px;
+    font-size: 0.7em;
+    color:green;
+    justify-content: center;
+} 
+.btn{
+    background-color:black;
+    color: white;
+    cursor: pointer;
+}
+
+.btn {
+    background-color: green;
+    width: 100px;
+    height: 30px;;
+    border-radius: 5px;
+}
+.info{
+   
+     color:black;
+     }
+
+.footer-phone-hours input[type="text"]
+ {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}

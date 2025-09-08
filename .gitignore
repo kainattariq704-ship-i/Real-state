@@ -1,0 +1,25 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+
+# PHP / Web
+vendor/
+*.env
+*.ini
+*.pem
+*.key
+
+# Node.js
+node_modules/
+npm-debug.log
+
+# IDE
+.vscode/
+.idea/
+
+# Build / Cache
+dist/
+build/
+.cache/
+ 
